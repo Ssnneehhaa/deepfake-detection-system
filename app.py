@@ -3,12 +3,20 @@ import torch
 import os
 import tempfile
 import sys
+import gdown
 
 # 🔥 Fix import path
 sys.path.append(os.path.abspath("."))
 
 from model.model import DeepfakeDetector
 from utils.predict import predict_video
+
+# =========================
+# DOWNLOAD MODEL IF MISSING
+# =========================
+if not os.path.exists("model.pt"):
+    url = "https://drive.google.com/uc?id=1NalmAln-9p509aqsA8JPszn9bykRTV1S"
+    gdown.download(url, "model.pt", quiet=False)
 
 # =========================
 # LOAD MODEL
