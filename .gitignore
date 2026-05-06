@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+venv310/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Images (generated outputs)
+*.png
+*.jpg
+*.jpeg
+
+model.pt
