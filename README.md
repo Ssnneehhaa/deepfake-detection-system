@@ -2,13 +2,6 @@
 
 An end-to-end pipeline that detects manipulated (deepfake) faces in videos, served in real time through a Streamlit web app.
 
-**Live demo:** [add your deployed app link here]
-
-![App screenshot](assets/demo.png)
-<!-- Add a screenshot of the app to an assets/ folder and keep this line. -->
-
----
-
 ## Overview
 
 Upload a video, and the app extracts frames, preprocesses the detected faces, runs them through a trained PyTorch model, and returns a **Real / Fake** verdict with a confidence score.
@@ -42,17 +35,6 @@ Video upload -> Frame extraction -> Face preprocessing -> Model inference -> Con
 - **Frames sampled per video:** [e.g. every Nth frame / 16 frames]
 - **Aggregation method:** [e.g. mean of frame probabilities]
 - **Confidence threshold:** [e.g. 0.5]
-
-## Results
-
-| Metric | Value |
-|---|---|
-| Accuracy | [fill in] |
-| Precision | [fill in] |
-| Recall | [fill in] |
-| F1-score | [fill in] |
-
-Evaluated on: [test split / dataset name]
 
 ## Project Structure
 
@@ -110,7 +92,3 @@ Then open the local URL shown in the terminal (usually http://localhost:8501).
 - Test on more datasets for better generalization
 - Add explainability (e.g. Grad-CAM heatmaps)
 
-## Author
-
-**Sneha Singh**
-GitHub: [add link] | LinkedIn: [add link]
